@@ -1,0 +1,47 @@
+name: vless_vpn
+description: Utility application
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Сетевой движок (Xray-core)
+  flutter_v2ray: ^1.0.10
+
+  # State management
+  provider: ^6.1.2
+
+  # Зашифрованное хранилище через Android Keystore
+  flutter_secure_storage: ^9.2.2
+
+  # Настройки (только не чувствительные: тема, автоподкл.)
+  shared_preferences: ^2.2.3
+
+  # Открытие внешних ссылок (браузер, Telegram)
+  url_launcher: ^6.3.0
+
+  # HTTP-клиент для запросов к API
+  http: ^1.2.2
+
+  # SHA-256 для деривации ключа AES
+  crypto: ^3.0.3
+
+  # AES-256-GCM расшифровка ответа API
+  cryptography: ^2.7.0
+
+  # Иконки Material
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

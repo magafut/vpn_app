@@ -1,0 +1,1 @@
+ C:\\Users\\Asus\\Desktop\\Приложение\\vless_vpn\\.dart_tool\\flutter_build\\57878803f004b36728c099e63a93f50c\\native_assets.json: 
